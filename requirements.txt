@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+streamlit>=1.40
+pandas
+numpy
+joblib
+scikit-learn==1.6.1
+sentence-transformers==5.7.0
+faiss-cpu==1.16.0
+google-genai==2.12.1

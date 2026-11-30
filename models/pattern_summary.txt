@@ -1,0 +1,1 @@
+Historical fraud rate across transactions: 12.2%. Most common fraud reasons: High amount (56), Location anomaly (55), Velocity breach (52), Unknown merchant (44), Off-hours (37). Fraud rate when is_international is Yes: 100%. Fraud rate when velocity_flag is Yes: 100%. Fraud rate when geo_anomaly_flag is Yes: 100%. Fraud rate when high_amount_flag is Yes: 100%.

@@ -1,0 +1,12 @@
+# Secrets - never commit
+.streamlit/secrets.toml
+.env
+
+# Python / environment
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Local only
+.DS_Store

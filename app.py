@@ -10,11 +10,18 @@ import re
 import time
 from pathlib import Path
 
-import faiss
 import joblib
 import pandas as pd
 import streamlit as st
-from sentence_transformers import SentenceTransformer
+
+try:
+    import faiss
+    from sentence_transformers import SentenceTransformer
+except Exception as import_error:  # show the real cause instead of a bare traceback
+    import sys
+    st.error(f"Import failed: {type(import_error).__name__}: {import_error}")
+    st.code(f"Python {sys.version}")
+    st.stop()
 
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_DIR = BASE_DIR / "models"
